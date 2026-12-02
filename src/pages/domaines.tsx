@@ -5,7 +5,6 @@ import { SpiderWeb } from "@/components/SpiderWeb";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Globe, Search, Shield, Zap, Check, ArrowRight, CheckCircle2, Clock, Users } from "lucide-react";
-import { DomainSearchBar } from "@/components/domains/DomainSearchBar";
 
 export default function Domaines() {
   const extensions = [
@@ -62,17 +61,15 @@ export default function Domaines() {
       <div className="relative z-10">
         <Header />
         
-        {/* Hero Section with Search Simulation */}
+        {/* Hero Section */}
         <section className="relative min-h-[70vh] flex items-center overflow-hidden pt-24 md:pt-32 pb-16">
-          {/* Background - Vue depuis la broussaille vers la ville */}
-          <div className="absolute inset-0 bg-gradient-to-t from-emerald-950 via-slate-800 to-blue-900" />
-          
-          {/* Animated orbs - Lumières de la ville au loin */}
-          <div className="absolute inset-0 overflow-hidden">
-            <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl animate-pulse" />
-            <div className="absolute top-1/4 right-1/3 w-80 h-80 bg-yellow-400/15 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
-            <div className="absolute bottom-1/3 right-1/4 w-72 h-72 bg-blue-400/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1.5s' }} />
-          </div>
+          {/* Background image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center"
+            style={{ backgroundImage: "url('/Hebergement-Web-Extensions-Domaine.png')" }}
+          />
+          {/* Readability overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/65 to-slate-900/35" />
 
           <div className="container mx-auto px-4 relative z-20">
             <div className="max-w-4xl mx-auto text-center">
@@ -87,15 +84,12 @@ export default function Domaines() {
                 Trouvez le <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-secondary to-blue-400 animate-pulse">nom de domaine</span> parfait au Gabon
               </h1>
               
-              <p className="text-xl md:text-2xl text-gray-300 mb-12 leading-relaxed">
+              <p className="text-xl md:text-2xl text-gray-200 mb-10 leading-relaxed">
                 Votre identité en ligne commence ici. Enregistrement rapide, protection WHOIS incluse.
               </p>
-              
-              {/* Search Bar - Functional */}
-              <DomainSearchBar />
 
               {/* Trust indicators */}
-              <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-300">
+              <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-200">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="h-5 w-5 text-green-400" />
                   <span>Protection WHOIS gratuite</span>
