@@ -5,6 +5,7 @@ import { SpiderWeb } from "@/components/SpiderWeb";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Globe, Search, Shield, Zap, Check, ArrowRight, CheckCircle2, Clock, Users } from "lucide-react";
+import { DomainSearchBar } from "@/components/domains/DomainSearchBar";
 
 export default function Domaines() {
   const extensions = [
@@ -90,8 +91,10 @@ export default function Domaines() {
                 Votre identité en ligne commence ici. Enregistrement rapide, protection WHOIS incluse.
               </p>
               
-              {/* Search Bar Simulation */}
-              <div className="max-w-3xl mx-auto mb-8">
+              {/* Search Bar - Functional */}
+              <DomainSearchBar />
+              {false && (
+              <div className="max-w-3xl mx-auto mb-8 hidden">
                 <div className="relative group">
                   {/* Glow effect */}
                   <div className="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-2xl blur-xl opacity-60 group-hover:opacity-100 transition-opacity" />
@@ -116,6 +119,7 @@ export default function Domaines() {
                   </div>
                 </div>
               </div>
+              )}
 
               {/* Trust indicators */}
               <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-300">
