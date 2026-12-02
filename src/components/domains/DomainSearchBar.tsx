@@ -20,28 +20,9 @@ export function DomainSearchBar({
 }: DomainSearchBarProps) {
   const [sld, setSld] = useState("");
   const [tld, setTld] = useState(fallbackTlds[0]);
-  const [tlds, setTlds] = useState<string[]>(fallbackTlds);
   const [state, setState] = useState<CheckState>("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [checkedDomain, setCheckedDomain] = useState("");
-
-  useEffect(() => {
-    let isMounted = true;
-
-    fetch("/api/domains/tlds")
-      .then((res) => res.json())
-      .then((data: { tlds?: string[] }) => {
-        if (isMounted && data.tlds && data.tlds.length > 0) {
-          setTlds(data.tlds);
-          setTld((current) => (data.tlds?.includes(current) ? current : data.tlds![0]));
-        }
-      })
-      .catch(() => {});
-
-    return () => {
-      isMounted = false;
-    };
-  }, []);
 
   const handleSubmit = async (event: FormEvent) => {
     event.preventDefault();
@@ -112,7 +93,7 @@ export function DomainSearchBar({
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                {tlds.map((option) => (
+                {fallbackTlds.map((option) => (
                   <SelectItem key={option} value={option} className="font-mono">
                     {option}
                   </SelectItem>
