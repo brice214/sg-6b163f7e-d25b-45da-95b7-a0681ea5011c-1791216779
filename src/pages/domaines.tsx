@@ -93,33 +93,6 @@ export default function Domaines() {
               
               {/* Search Bar - Functional */}
               <DomainSearchBar />
-              {false && (
-              <div className="max-w-3xl mx-auto mb-8 hidden">
-                <div className="relative group">
-                  {/* Glow effect */}
-                  <div className="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-2xl blur-xl opacity-60 group-hover:opacity-100 transition-opacity" />
-                  
-                  {/* Search bar */}
-                  <div className="relative bg-white rounded-xl p-2 flex items-center gap-2 shadow-2xl">
-                    <div className="flex-1 flex items-center gap-3 px-4 py-4 bg-gray-50 rounded-lg">
-                      <Globe className="h-6 w-6 text-gray-400" />
-                      <span className="text-lg text-gray-400 font-mono">votreentreprise</span>
-                      <span className="text-lg font-bold text-primary font-mono">.com</span>
-                    </div>
-                    <Button 
-                      asChild
-                      size="lg" 
-                      className="bg-gradient-to-r from-primary to-secondary hover:opacity-90 text-white px-8 py-6 text-base font-semibold shadow-lg"
-                    >
-                      <a href="https://portail.spiderhoster.com/cart.php?a=add&domain=register" target="_blank" rel="noopener noreferrer">
-                        <Search className="mr-2 h-5 w-5" />
-                        Vérifier la disponibilité
-                      </a>
-                    </Button>
-                  </div>
-                </div>
-              </div>
-              )}
 
               {/* Trust indicators */}
               <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-300">
