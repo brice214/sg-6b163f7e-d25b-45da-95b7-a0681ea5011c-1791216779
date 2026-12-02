@@ -13,6 +13,7 @@ import choisirNomDeDomaine from "./choisir-nom-de-domaine";
 import lesPrincipalesMethodesDePaiementMobileMoneyAuGabon from "./les-principales-methodes-de-paiement-mobile-money-au-gabon";
 import cestQuoiWordpress from "./cest-quoi-wordpress";
 import questCeQuunDomaineDePremierNiveauTld from "./quest-ce-quun-domaine-de-premier-niveau-tld";
+import obtenezHebergementWebSurEtFiablePortGentil from "./obtenez-un-hebergement-web-sur-et-fiable-a-port-gentil-au-gabon";
 
 export const blogContentMap: Record<string, BlogArticleContent> = {
   [hebergementWordpressOptimisePortGentil.slug]: hebergementWordpressOptimisePortGentil,
@@ -29,4 +30,5 @@ export const blogContentMap: Record<string, BlogArticleContent> = {
   [lesPrincipalesMethodesDePaiementMobileMoneyAuGabon.slug]: lesPrincipalesMethodesDePaiementMobileMoneyAuGabon,
   [cestQuoiWordpress.slug]: cestQuoiWordpress,
   [questCeQuunDomaineDePremierNiveauTld.slug]: questCeQuunDomaineDePremierNiveauTld,
+  [obtenezHebergementWebSurEtFiablePortGentil.slug]: obtenezHebergementWebSurEtFiablePortGentil,
 };

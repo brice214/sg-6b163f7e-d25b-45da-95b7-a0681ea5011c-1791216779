@@ -263,4 +263,27 @@ export const blogArticles: BlogArticleMeta[] = [
       "Qu'est-ce qu'un TLD (domaine de premier niveau) ? Différences entre .com, .ga et .africa. Guide complet SPIDERHOSTER.",
     keywords: ["TLD", "domaine de premier niveau", "extension .ga", "ccTLD Gabon"],
   },
+  {
+    slug: "obtenez-un-hebergement-web-sur-et-fiable-a-port-gentil-au-gabon",
+    urlCategory: "hebergement-web",
+    title: "Obtenez un hébergement web sûr et fiable à Port-Gentil au Gabon",
+    excerpt:
+      "Développeurs et entreprises de Port-Gentil : découvrez comment bénéficier d'un hébergement web sécurisé, rapide et fiable, pensé pour la capitale économique du Gabon.",
+    category: "Hébergement Web",
+    date: "27 Juil 2024",
+    author: "Équipe SPIDERHOSTER",
+    readTime: "9 min",
+    metaDescription:
+      "Hébergement web sûr et fiable à Port-Gentil, Gabon : SSL gratuit, sauvegardes automatiques, support local 24/7, paiement Airtel Money et Moov Money. Guide pour développeurs et entreprises.",
+    keywords: [
+      "hébergement web Port-Gentil",
+      "hébergeur Port-Gentil Gabon",
+      "hébergement sécurisé Port-Gentil",
+      "développeur web Port-Gentil",
+      "entreprise Port-Gentil site internet",
+      "hébergement fiable Gabon",
+    ],
+    coverImage: "/generated/hebergement-web-port-gentil-gabon.png",
+    coverImageAlt: "Salle serveur sécurisée illustrant un hébergement web fiable à Port-Gentil, Gabon",
+  },
 ];
