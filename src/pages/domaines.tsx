@@ -122,7 +122,7 @@ export default function Domaines() {
                 Tarifs Transparents
               </Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-4 font-mono">
-                Extensions disponibles
+                Extensions populaires
               </h2>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
                 Tous nos domaines incluent la protection WHOIS et une gestion complète
