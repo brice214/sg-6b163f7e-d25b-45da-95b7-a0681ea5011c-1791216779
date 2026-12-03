@@ -16,7 +16,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Pourquoi la diversité des modes de paiement est essentielle au Gabon",
+      text: "Pourquoi la diversité des modes de paiement est essentielle au Gabon",
     },
     {
       type: "paragraph",
@@ -28,7 +28,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Airtel Money : le paiement mobile le plus rapide",
+      text: "Airtel Money : le paiement mobile le plus rapide",
     },
     {
       type: "paragraph",
@@ -40,7 +40,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Moov Money : une alternative mobile tout aussi fiable",
+      text: "Moov Money : une alternative mobile tout aussi fiable",
     },
     {
       type: "paragraph",
@@ -50,7 +50,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Carte bancaire : pour les entreprises et clients internationaux",
+      text: "Carte bancaire : pour les entreprises et clients internationaux",
     },
     {
       type: "paragraph",
@@ -62,7 +62,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Virement bancaire, chèque et espèces : les solutions pour les entreprises et administrations",
+      text: "Virement bancaire, chèque et espèces : les solutions pour les entreprises et administrations",
     },
     {
       type: "paragraph",
@@ -80,7 +80,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Comment régler votre facture depuis votre espace client",
+      text: "Comment régler votre facture depuis votre espace client",
     },
     {
       type: "list",
@@ -93,7 +93,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Sécurité des paiements : notre engagement",
+      text: "Sécurité des paiements : notre engagement",
     },
     {
       type: "paragraph",
@@ -112,7 +112,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Quel mode de paiement choisir selon votre profil ?",
+      text: "Quel mode de paiement choisir selon votre profil ?",
     },
     {
       type: "paragraph",
@@ -134,7 +134,7 @@ const content: BlogArticleContent = {
     },
     {
       type: "heading",
-      content: "Conclusion : un hébergeur pensé pour les réalités du paiement en Afrique",
+      text: "Conclusion : un hébergeur pensé pour les réalités du paiement en Afrique",
     },
     {
       type: "paragraph",
