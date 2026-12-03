@@ -234,6 +234,8 @@ export const blogArticles: BlogArticleMeta[] = [
     metaDescription:
       "Les principales méthodes de paiement mobile money au Gabon : Airtel Money, Moov Money, intégration e-commerce et paiement d'hébergement web.",
     keywords: ["mobile money Gabon", "Airtel Money", "Moov Money", "paiement en ligne Gabon"],
+    coverImage: "/Reseau-mobile-money-Gabon.png",
+    coverImageAlt: "Réseau mobile money au Gabon : paiement Airtel Money et Moov Money pour l'hébergement web et le e-commerce",
   },
   {
     slug: "cest-quoi-wordpress",
