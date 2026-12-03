@@ -14,6 +14,7 @@ import lesPrincipalesMethodesDePaiementMobileMoneyAuGabon from "./les-principale
 import cestQuoiWordpress from "./cest-quoi-wordpress";
 import questCeQuunDomaineDePremierNiveauTld from "./quest-ce-quun-domaine-de-premier-niveau-tld";
 import obtenezHebergementWebSurEtFiablePortGentil from "./obtenez-un-hebergement-web-sur-et-fiable-a-port-gentil-au-gabon";
+import lesDifferentsModesDePaiementSpiderhoster from "./les-differents-modes-de-paiement-acceptes-sur-la-plateforme-dhebergement-web-spiderhoster";
 
 export const blogContentMap: Record<string, BlogArticleContent> = {
   [hebergementWordpressOptimisePortGentil.slug]: hebergementWordpressOptimisePortGentil,
@@ -31,4 +32,5 @@ export const blogContentMap: Record<string, BlogArticleContent> = {
   [cestQuoiWordpress.slug]: cestQuoiWordpress,
   [questCeQuunDomaineDePremierNiveauTld.slug]: questCeQuunDomaineDePremierNiveauTld,
   [obtenezHebergementWebSurEtFiablePortGentil.slug]: obtenezHebergementWebSurEtFiablePortGentil,
+  [lesDifferentsModesDePaiementSpiderhoster.slug]: lesDifferentsModesDePaiementSpiderhoster,
 };
