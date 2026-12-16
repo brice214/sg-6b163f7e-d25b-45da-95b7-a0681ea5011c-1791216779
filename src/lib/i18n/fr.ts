@@ -38,6 +38,7 @@ export const fr: Dictionary = {
       clientArea: "Espace Client",
       privacyPolicy: "Politique de Confidentialité",
       terms: "CGU",
+      gdpr: "RGPD",
     },
     contactTitle: "Contact",
     addressLine1: "Immeuble ASCOMA, 7ème étage",
