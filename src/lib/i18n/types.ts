@@ -37,6 +37,7 @@ export interface Dictionary {
       clientArea: string;
       privacyPolicy: string;
       terms: string;
+      gdpr: string;
     };
     contactTitle: string;
     addressLine1: string;

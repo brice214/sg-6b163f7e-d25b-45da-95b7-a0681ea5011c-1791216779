@@ -100,6 +100,11 @@ export function Footer() {
                   {t.footer.company.terms}
                 </Link>
               </li>
+              <li>
+                <Link href={localizedHref("/rgpd")} className="text-background/70 hover:text-background transition-colors">
+                  {t.footer.company.gdpr}
+                </Link>
+              </li>
             </ul>
           </div>
 
