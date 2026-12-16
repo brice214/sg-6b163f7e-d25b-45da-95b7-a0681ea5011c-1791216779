@@ -7,7 +7,7 @@ const content: BlogArticleContent = {
     {
       type: "paragraph",
       content: [
-        "Un site piraté, c'est un business à l'arrêt : perte de données, confiance des clients ébranlée, parfois blacklistage par Google. Chez SPIDERHOSTER, la sécurité n'est pas une option payante en plus — c'est intégré par défaut à chaque forfait, dès le premier jour. Voici, en détail, comment nous protégeons votre site au quotidien.",
+        "Un site piraté, c'est un business à l'arrêt : perte de données, confiance des clients ébranlée, parfois blacklistage par Google. Chez SPIDERHOSTER, la sécurité n'est pas une option payante en plus - c'est intégré par défaut à chaque forfait, dès le premier jour. Voici, en détail, comment nous protégeons votre site au quotidien.",
       ],
     },
     {
@@ -63,12 +63,20 @@ const content: BlogArticleContent = {
     },
     {
       type: "subheading",
-      text: "3. Sauvegardes automatiques quotidiennes",
+      text: "3. Sauvegardes : automatiques sur le cloud, en option sur VPS",
     },
     {
       type: "paragraph",
       content: [
-        "Votre site est sauvegardé automatiquement chaque jour, sur des serveurs distincts de votre hébergement principal. En cas d'incident — piratage, erreur humaine, panne matérielle — nous pouvons restaurer votre site à un état antérieur sain en quelques minutes.",
+        "La politique de sauvegarde dépend du type d'hébergement souscrit :",
+      ],
+    },
+    {
+      type: "list",
+      items: [
+        "Hébergement cloud : vos sites sont sauvegardés automatiquement chaque jour, sur des serveurs distincts, sans aucune démarche de votre part.",
+        "Serveur VPS : la sauvegarde automatique est disponible en option à la commande. Sans cette option, aucune sauvegarde n'est effectuée automatiquement sur votre serveur.",
+        "Hébergement mutualisé : la sauvegarde de vos applications (fichiers, base de données) relève de votre responsabilité. Nous vous recommandons d'exporter régulièrement vos données.",
       ],
     },
     {
@@ -102,7 +110,7 @@ const content: BlogArticleContent = {
     {
       type: "paragraph",
       content: [
-        "Le système d'exploitation, le serveur web et les composants critiques (PHP, bases de données) sont maintenus à jour en permanence par notre équipe technique, afin de corriger les failles de sécurité dès qu'un correctif est disponible — sans que vous ayez à y penser.",
+        "Le système d'exploitation, le serveur web et les composants critiques (PHP, bases de données) sont maintenus à jour en permanence par notre équipe technique, afin de corriger les failles de sécurité dès qu'un correctif est disponible - sans que vous ayez à y penser.",
       ],
     },
     {
@@ -136,12 +144,13 @@ const content: BlogArticleContent = {
     {
       type: "list",
       items: [
-        "Utilisez un mot de passe fort et unique pour votre espace client et votre panneau d'administration — jamais le même que sur un autre service.",
+        "Utilisez un mot de passe fort et unique pour votre espace client et votre panneau d'administration - jamais le même que sur un autre service.",
         "Activez la double authentification (2FA) sur votre espace client dès qu'elle est disponible.",
         "Mettez à jour WordPress, vos thèmes et vos extensions dès qu'une nouvelle version est publiée.",
         "Supprimez les comptes administrateurs inutilisés et limitez le nombre de personnes ayant un accès total.",
         "Installez uniquement des extensions et thèmes provenant de sources fiables et maintenues régulièrement.",
         "Consultez régulièrement les journaux d'activité de votre site pour repérer toute connexion suspecte.",
+        "Si vous êtes en hébergement mutualisé, exportez et sauvegardez vous-même vos fichiers et votre base de données régulièrement : ce type d'offre ne comprend pas de sauvegarde automatique incluse.",
       ],
     },
     {
@@ -160,7 +169,8 @@ const content: BlogArticleContent = {
         "Contactez immédiatement notre support technique via le chat, WhatsApp ou votre espace client.",
         "Nous isolons le site concerné pour éviter toute propagation vers d'autres comptes.",
         "Notre équipe analyse les fichiers et les journaux pour identifier l'origine de l'incident.",
-        "Si nécessaire, nous restaurons votre site à partir de la dernière sauvegarde saine disponible.",
+        "Si une sauvegarde automatique existe (cloud, ou VPS avec l'option souscrite), nous restaurons votre site à partir de la dernière version saine disponible.",
+        "En hébergement mutualisé, la restauration dépend de vos propres sauvegardes : conservez-les régulièrement à jour.",
         "Nous vous recommandons de changer tous vos mots de passe (hébergement, WordPress, emails) après l'incident.",
       ],
     },
