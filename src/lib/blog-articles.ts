@@ -310,4 +310,27 @@ export const blogArticles: BlogArticleMeta[] = [
     coverImage: "/Modes-de-paiement-securises-sur-hebergement-web-Spiderhoster.png",
     coverImageAlt: "Modes de paiement sécurisés sur la plateforme d'hébergement web SPIDERHOSTER : Airtel Money, Moov Money, carte bancaire",
   },
+  {
+    slug: "comment-nous-assurons-la-securite-de-votre-site-web",
+    urlCategory: "securite",
+    title: "Comment nous assurons la sécurité de votre site web",
+    excerpt:
+      "SSL gratuit, pare-feu applicatif, sauvegardes quotidiennes, détection de malwares : découvrez toutes les mesures mises en place par SPIDERHOSTER pour protéger votre site au quotidien.",
+    category: "Sécurité",
+    date: "16 Déc 2026",
+    author: "Équipe SPIDERHOSTER",
+    readTime: "9 min",
+    metaDescription:
+      "Comment SPIDERHOSTER sécurise votre site web au Gabon : SSL gratuit, pare-feu, protection anti-DDoS, sauvegardes automatiques, support 24/7. Guide complet sécurité hébergement.",
+    keywords: [
+      "sécurité site web Gabon",
+      "sécuriser hébergement web",
+      "pare-feu hébergement",
+      "protection anti-DDoS Gabon",
+      "sauvegarde automatique site web",
+      "hébergement sécurisé Afrique",
+    ],
+    coverImage: "/generated/securite-site-web-protection-spiderhoster.png",
+    coverImageAlt: "Illustration de la sécurité d'un site web avec pare-feu, SSL et protection des données chez SPIDERHOSTER",
+  },
 ];
