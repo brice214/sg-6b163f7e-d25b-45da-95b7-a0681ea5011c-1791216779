@@ -70,6 +70,7 @@ export default function Document({ locale }: CustomDocumentProps) {
     <Html lang={locale}>
       <Head>
         <SEOElements />
+        <meta name="google-site-verification" content="Hy6HQlxCVL3HgF8dF5hFpZk03nupEdKSceZsPURTvv0" />
         <meta name="geo.region" content="GA" />
         <meta name="geo.placename" content="Libreville" />
         <meta name="language" content={locale === "en" ? "English" : "French"} />
