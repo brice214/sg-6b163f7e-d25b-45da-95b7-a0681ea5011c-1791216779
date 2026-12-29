@@ -43,7 +43,7 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - [x] Point 4 - VPS: mention non-gere + fonctionnalites communes
 - [x] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises + navigation + lien croise depuis VPS
 - [ ] Point 6 - Repercuter tout en version anglaise
-- [ ] Point 7 - Conversion prix vers USD/EUR
+- [x] Point 7 - Conversion prix vers USD/EUR: deja en place via portal.ts + PricingSection (task-35), corrige le gap sur domaines.tsx (prix + CTA non brancees)
 - [ ] Point 8 - Verification ciblage SEO par devise/region
 - [ ] Point 9 - Mise a jour Calculateur
 - [ ] Point 10 - Mise a jour sitemap.xml
