@@ -114,6 +114,19 @@ const includedFeatures: FeatureCategory[] = [
     ],
   },
   {
+    icon: ShieldCheck,
+    title: "Sécurité avancée",
+    items: [
+      "Protection anti-DDoS entreprise",
+      "Pare-feu applicatif (WAF)",
+      "Protection anti-bot",
+      "Analyse automatique des malwares",
+      "Verrouillage de sécurité FTP",
+      "Authentification à deux facteurs",
+      "Protection anti force brute",
+    ],
+  },
+  {
     icon: Code2,
     title: "Outils de développement",
     wide: true,
@@ -130,19 +143,6 @@ const includedFeatures: FeatureCategory[] = [
       "Gestion DNS complète",
       "Gestionnaire de fichiers en ligne",
       "Outils dédiés WordPress, Magento, Laravel",
-    ],
-  },
-  {
-    icon: ShieldCheck,
-    title: "Sécurité avancée",
-    items: [
-      "Protection anti-DDoS entreprise",
-      "Pare-feu applicatif (WAF)",
-      "Protection anti-bot",
-      "Analyse automatique des malwares",
-      "Verrouillage de sécurité FTP",
-      "Authentification à deux facteurs",
-      "Protection anti force brute",
     ],
   },
 ];
