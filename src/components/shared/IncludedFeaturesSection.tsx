@@ -17,6 +17,8 @@ interface IncludedFeaturesSectionProps {
 }
 
 export function IncludedFeaturesSection({ badgeLabel, title, subtitle, categories }: IncludedFeaturesSectionProps) {
+  const gridColsClass = categories.length <= 2 ? "md:grid-cols-2 max-w-4xl" : "md:grid-cols-2 lg:grid-cols-3 max-w-6xl";
+
   return (
     <section className="py-20 lg:py-28 bg-background">
       <div className="container mx-auto px-4">
@@ -28,7 +30,7 @@ export function IncludedFeaturesSection({ badgeLabel, title, subtitle, categorie
           {subtitle && <p className="text-muted-foreground max-w-2xl mx-auto text-lg">{subtitle}</p>}
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className={`grid ${gridColsClass} gap-6 mx-auto`}>
           {categories.map((category) => {
             const Icon = category.icon;
             return (

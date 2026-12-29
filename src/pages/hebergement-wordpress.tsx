@@ -5,8 +5,9 @@ import { SpiderWeb } from "@/components/SpiderWeb";
 import { PageHero } from "@/components/shared/PageHero";
 import { FeatureGrid, type FeatureItem } from "@/components/shared/FeatureGrid";
 import { PricingSection, type PricingPlan } from "@/components/shared/PricingSection";
+import { IncludedFeaturesSection, type FeatureCategory } from "@/components/shared/IncludedFeaturesSection";
 import { PageFAQ, type FAQItem } from "@/components/shared/PageFAQ";
-import { Sparkles, Zap, Shield, Database, Layers, RefreshCw, Settings } from "lucide-react";
+import { Sparkles, Zap, Shield, Database, Layers, RefreshCw, Settings, Rocket, ShieldCheck } from "lucide-react";
 
 const forfaits: PricingPlan[] = [
   {
@@ -145,6 +146,32 @@ const faq: FAQItem[] = [
   },
 ];
 
+const wpIncludedFeatures: FeatureCategory[] = [
+  {
+    icon: Rocket,
+    title: "Fonctionnalités avancées de WordPress",
+    items: [
+      "Environnement de test WordPress",
+      "Gestionnaire WordPress intégré",
+      "Optimisation StackCache®",
+      "Clonage WordPress",
+      "Mises à jour automatiques",
+      "Rapport de somme de contrôle WordPress",
+      "WP-CLI",
+    ],
+  },
+  {
+    icon: ShieldCheck,
+    title: "Sécurité de niveau entreprise",
+    items: [
+      "Protection contre les attaques DDoS et WAF",
+      "Analyse des logiciels malveillants",
+      "Sécurité de connexion",
+      "Certificats SSL gratuits",
+    ],
+  },
+];
+
 export default function HebergementWordPress() {
   return (
     <>
@@ -190,6 +217,12 @@ export default function HebergementWordPress() {
           plans={forfaits}
           billingToggle
           footnote="💳 Paiements acceptés : Airtel Money, Moov Money, Carte bancaire, Virement, Chèque, Espèces"
+        />
+        <IncludedFeaturesSection
+          badgeLabel="Inclus Partout"
+          title="Commun à tous les forfaits WordPress"
+          subtitle="Chaque forfait WordPress inclut ces fonctionnalités, sans exception"
+          categories={wpIncludedFeatures}
         />
         <PageFAQ
           badgeLabel="FAQ"
