@@ -45,7 +45,7 @@ export function PricingSection({
 
   const monthlyLabel = locale === "en" ? "Monthly" : "Mensuel";
   const annualLabel = locale === "en" ? "Yearly" : "Annuel";
-  const popularLabel = locale === "en" ? "\u2b50 Most Popular \u2b50" : "\u2b50 Le plus populaire \u2b50";
+  const popularLabel = locale === "en" ? "\u2b50 Most Popular" : "\u2b50 Le plus populaire";
   const chooseLabel = locale === "en" ? "Choose " : "Choisir ";
   const perMonthLabel = locale === "en" ? "/month" : "/mois";
   const perYearLabel = locale === "en" ? "/year" : "/an";
