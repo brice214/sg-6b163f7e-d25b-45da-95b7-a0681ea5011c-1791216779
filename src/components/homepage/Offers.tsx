@@ -33,6 +33,14 @@ const planData = [
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=annually",
     popular: false,
   },
+  {
+    priceMonthly: "6590",
+    priceAnnually: "79080",
+    renewalMonthly: "8950",
+    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/premium&billingcycle=monthly",
+    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/premium&billingcycle=annually",
+    popular: false,
+  },
 ];
 
 export function Offers() {
@@ -116,7 +124,7 @@ export function Offers() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
           {plans.map((plan, index) => {
             const rawPrice = isAnnual ? plan.priceAnnually : plan.priceMonthly;
             const priceValue = formatPlanPrice(parsePriceToNumber(rawPrice));

@@ -84,6 +84,11 @@ export const homepageFr: HomepageContent = {
         description: "Performance maximale",
         features: ["500 Go d'espace web", "Bande passante illimitée", "10 bases de données", "10 sous-domaines", "30 comptes email", "Certificat SSL gratuit", "WordPress optimisé", "Support 24/7"],
       },
+      {
+        name: "Premium",
+        description: "Pour les projets exigeants",
+        features: ["Espace web illimité", "Bande passante illimitée", "Bases de données illimitées", "Sous-domaines illimités", "5 domaines supplémentaires", "Comptes email illimités", "Certificat SSL gratuit", "WordPress optimisé", "Support 24/7"],
+      },
     ],
   },
   testimonials: {
