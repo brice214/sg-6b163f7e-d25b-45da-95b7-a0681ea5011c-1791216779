@@ -41,7 +41,7 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - [x] Point 2 - Hebergement WordPress: nouveaux tarifs WP Lanceur/Pro/Premium + note domaine gratuit annuel + fonctionnalites communes (avancees WordPress + securite entreprise)
 - [x] Point 3 - Domaines: mise a jour carte .GA (17000/20000 FCFA)
 - [x] Point 4 - VPS: mention non-gere + fonctionnalites communes
-- [ ] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises
+- [x] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises + navigation + lien croise depuis VPS
 - [ ] Point 6 - Repercuter tout en version anglaise
 - [ ] Point 7 - Conversion prix vers USD/EUR
 - [ ] Point 8 - Verification ciblage SEO par devise/region
