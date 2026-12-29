@@ -109,7 +109,7 @@ export const homepageEn: HomepageContent = {
     title: "Frequently Asked Questions",
     subtitle: "Everything you need to know about our hosting services",
     items: [
-      { question: "Which hosting plan should I choose?", answer: "For a portfolio or blog, our Starter web hosting plan is enough. For a WordPress site, go with our optimized WordPress hosting. For more demanding projects that need dedicated resources and full control, choose a VPS." },
+      { question: "Which hosting plan should I choose?", answer: "For a portfolio or blog, our Lanceur web hosting plan is enough. For a WordPress site, go with our optimized WordPress hosting. For more demanding projects that need dedicated resources and full control, choose a VPS." },
       { question: "Can I migrate my existing website to SPIDERHOSTER?", answer: "Absolutely. Our technical team assists with your migration free of charge. Contact support with your current hosting details, and we will handle the transfer with zero downtime." },
       { question: "Where are your datacenters located?", answer: "Our datacenters are located in the United Kingdom, ensuring state-of-the-art infrastructure with optimal connectivity for Africa and the rest of the world." },
       { question: "Can I change my plan later?", answer: "Yes, you can upgrade or downgrade your plan at any time from your client area. Changes take effect immediately." },

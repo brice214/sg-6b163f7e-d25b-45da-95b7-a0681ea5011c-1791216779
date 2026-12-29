@@ -109,7 +109,7 @@ export const homepageFr: HomepageContent = {
     title: "Questions fréquentes",
     subtitle: "Tout ce que vous devez savoir sur nos services d'hébergement",
     items: [
-      { question: "Quel hébergement choisir ?", answer: "Pour un portfolio ou un blog, notre offre Starter en hébergement web suffit. Pour un site WordPress, optez pour notre hébergement WordPress optimisé. Pour des projets plus exigeants nécessitant des ressources dédiées et un contrôle total, choisissez un VPS." },
+      { question: "Quel hébergement choisir ?", answer: "Pour un portfolio ou un blog, notre offre Lanceur en hébergement web suffit. Pour un site WordPress, optez pour notre hébergement WordPress optimisé. Pour des projets plus exigeants nécessitant des ressources dédiées et un contrôle total, choisissez un VPS." },
       { question: "Puis-je migrer mon site existant vers SPIDERHOSTER ?", answer: "Absolument. Notre équipe technique vous accompagne gratuitement dans votre migration. Contactez le support avec les détails de votre hébergement actuel, et nous nous occupons du transfert sans interruption de service." },
       { question: "Où sont situés vos datacenters ?", answer: "Nos datacenters sont situés au Royaume-Uni, garantissant une infrastructure de pointe avec une connectivité optimale pour l'Afrique et le monde entier." },
       { question: "Puis-je changer de forfait plus tard ?", answer: "Oui, vous pouvez upgrader ou downgrader votre forfait à tout moment depuis votre espace client. Le changement est effectif immédiatement." },
