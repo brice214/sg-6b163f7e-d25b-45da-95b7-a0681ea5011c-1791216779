@@ -70,17 +70,17 @@ export const homepageFr: HomepageContent = {
     paymentNote: "💳 Paiements acceptés : Airtel Money, Moov Money, Carte bancaire, Virement, Chèque, Espèces",
     plans: [
       {
-        name: "Starter",
-        description: "Parfait pour démarrer",
+        name: "Lanceur",
+        description: "Parfait pour débuter",
         features: ["2 Go d'espace web", "Bande passante illimitée", "1 base de données", "1 sous-domaine", "10 comptes email", "Certificat SSL gratuit", "WordPress optimisé", "Support 24/7"],
       },
       {
-        name: "Evolution",
-        description: "Notre meilleur rapport qualité-prix",
+        name: "Business",
+        description: "Notre meilleure offre",
         features: ["300 Go d'espace web", "Bande passante illimitée", "4 bases de données", "4 sous-domaines", "20 comptes email", "Certificat SSL gratuit", "WordPress optimisé", "Support 24/7"],
       },
       {
-        name: "Premium",
+        name: "Pro",
         description: "Performance maximale",
         features: ["500 Go d'espace web", "Bande passante illimitée", "10 bases de données", "10 sous-domaines", "30 comptes email", "Certificat SSL gratuit", "WordPress optimisé", "Support 24/7"],
       },

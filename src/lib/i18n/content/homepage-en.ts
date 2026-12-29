@@ -70,17 +70,17 @@ export const homepageEn: HomepageContent = {
     paymentNote: "💳 Payments accepted: Airtel Money, Moov Money, Credit Card, Bank Transfer, Check, Cash",
     plans: [
       {
-        name: "Starter",
+        name: "Lanceur",
         description: "Perfect to get started",
         features: ["2 GB Web Space", "Unlimited Bandwidth", "1 Database", "1 Subdomain", "10 Email Accounts", "Free SSL Certificate", "Optimized WordPress", "24/7 Support"],
       },
       {
-        name: "Evolution",
+        name: "Business",
         description: "Our best-value plan",
         features: ["300 GB Web Space", "Unlimited Bandwidth", "4 Databases", "4 Subdomains", "20 Email Accounts", "Free SSL Certificate", "Optimized WordPress", "24/7 Support"],
       },
       {
-        name: "Premium",
+        name: "Pro",
         description: "Maximum performance",
         features: ["500 GB Web Space", "Unlimited Bandwidth", "10 Databases", "10 Subdomains", "30 Email Accounts", "Free SSL Certificate", "Optimized WordPress", "24/7 Support"],
       },

@@ -10,22 +10,22 @@ import { parsePriceToNumber } from "@/lib/i18n/portal";
 
 const planData = [
   {
-    priceMonthly: "3050",
-    priceAnnually: "36600",
-    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/starter&billingcycle=monthly",
-    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/starter&billingcycle=annually",
+    priceMonthly: "990",
+    priceAnnually: "11880",
+    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/lanceur&billingcycle=monthly",
+    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/lanceur&billingcycle=annually",
     popular: false,
   },
   {
-    priceMonthly: "5800",
-    priceAnnually: "69600",
-    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/evolution&billingcycle=monthly",
-    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/evolution&billingcycle=annually",
+    priceMonthly: "1790",
+    priceAnnually: "21480",
+    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/business&billingcycle=monthly",
+    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/business&billingcycle=annually",
     popular: true,
   },
   {
-    priceMonthly: "7500",
-    priceAnnually: "90000",
+    priceMonthly: "2890",
+    priceAnnually: "34680",
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=annually",
     popular: false,
