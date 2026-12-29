@@ -23,6 +23,7 @@ export function Header() {
     { path: "/hebergement-web", label: t.header.nav.webHosting },
     { path: "/hebergement-wordpress", label: t.header.nav.wordpress },
     { path: "/hebergement-vps", label: t.header.nav.vps },
+    { path: "/serveurs-cloud", label: "Serveur Cloud" },
     { path: "/emails-professionnels", label: t.header.nav.professionalEmails },
     { path: "/domaines", label: t.header.nav.domains },
     { path: "/calculateur", label: t.header.nav.calculator, highlight: true },

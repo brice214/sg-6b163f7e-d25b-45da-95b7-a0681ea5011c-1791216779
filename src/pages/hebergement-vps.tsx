@@ -6,6 +6,7 @@ import { PageHero } from "@/components/shared/PageHero";
 import { FeatureGrid, type FeatureItem } from "@/components/shared/FeatureGrid";
 import { PricingSection, type PricingPlan } from "@/components/shared/PricingSection";
 import { PageFAQ, type FAQItem } from "@/components/shared/PageFAQ";
+import Link from "next/link";
 import { Server, Cpu, HardDrive, Network, Shield, Zap, LayoutDashboard, Terminal, Info, Headphones } from "lucide-react";
 
 const commonFeatures = [
@@ -262,7 +263,11 @@ export default function HebergementVPS() {
             <div className="max-w-4xl mx-auto flex items-start gap-3 rounded-xl border border-accent/30 bg-accent/5 p-4">
               <Info className="h-5 w-5 text-accent flex-shrink-0 mt-0.5" />
               <p className="text-sm text-foreground/80">
-                <strong className="text-foreground">VPS non managés :</strong> vous disposez d&apos;un accès root complet et êtes responsable de la gestion de votre serveur (système, sécurité applicative, mises à jour). Notre support reste disponible 24/7 pour toute question liée à l&apos;infrastructure.
+                <strong className="text-foreground">VPS non managés :</strong> vous disposez d&apos;un accès root complet et êtes responsable de la gestion de votre serveur (système, sécurité applicative, mises à jour). Notre support reste disponible 24/7 pour toute question liée à l&apos;infrastructure. Vous préférez une solution clé en main ?{" "}
+                <Link href="/serveurs-cloud" className="font-semibold text-accent underline hover:no-underline">
+                  Découvrez nos Serveurs Cloud gérés
+                </Link>
+                .
               </p>
             </div>
           </div>

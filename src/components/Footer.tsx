@@ -55,6 +55,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href={localizedHref("/serveurs-cloud")} className="text-background/70 hover:text-background transition-colors">
+                  Serveur Cloud
+                </Link>
+              </li>
+              <li>
                 <Link href={localizedHref("/emails-professionnels")} className="text-background/70 hover:text-background transition-colors">
                   {t.footer.services.professionalEmails}
                 </Link>
