@@ -1,0 +1,149 @@
+Mise à jour des prix des forfaits pour 2027, sans régression, analyse d'abord et met à jour point par point et laisse moi valider avant de poursuive le point suivant. Toujours respecter la charte graphique actuelle.
+
+Ajuste/modifie les prix de chaque forfaits selon le type de services d'hébergement et domaine ci-dessous:
+
+1. Hébergement Web (https://www.spiderhoster.com/hebergement-web)
+
+Lanceur : à l'entrée	990 FCFA,	1 590 FCFA au renouvellement
+Business:  1790 FCFA à l'entrée,	3 590 FCFA, au renouvellement
+Pro :	2890 FCFA à l'entrée,	4 940 FCFA au renouvellement
+
+Sur cette même page, ajoute un quatrième forfait avec les caractéristiques ci-dessous:
+Premium: 6590 FCFA à l'entrée, 8950 FCFA au renouvellement
+Espace web Illimité
+Bande passante Illimitée
+Bases de données Illimitées
+Sous-domaines Illimités
+Domaines supplémentaires: 5
+Comptes Emails Illimités
+Certificat SSL Gratuit
+WordPress Optimisé
+Support 24/7
+
+Ajoute une indication lorsque l'utilisateur passe le commutateur à "Annuel": Nom de domaine gratuit la première année pour les forfaits Business, Pro et Premium (pas Starter)
+
+2. Hébergement WordPress (https://www.spiderhoster.com/hebergement-wordpress)
+
+WP Lanceur : 1 490 FCFA à l'entrée, 3590 FCFA au renouvellement.
+WP Pro : 2 990 FCFA à l'entrée, 4890 FCFA au renouvellement.
+WP Premium : 4 990 FCFA à l'entrée, 7 990 FCFA au renouvellement.
+
+Ajoute une indication lorsque l'utilisateur passe le commutateur à "Annuel": Nom de domaine gratuit la première année pour les forfaits WP Pro et WP Premium (pas WP Lanceur)
+
+
+3. Domaines (https://www.spiderhoster.com/domaines)
+
+Met à jour juste la carte de .GA
+1ère année: 17000 FCFA
+
+Renouvellement: 20000 FCFA
+
+4. Page VPS (https://www.spiderhoster.com/hebergement-vps)
+Juste préciser aux client que ces VPS sont non-géré, c'est à dire que le client est seul rsponsable de la gestion de son VPS.
+
+Caractéristiques communs à tous les VPS
+
+Fonctionnalités
+Accès root complet
+Panneau de commande WHM/cPanel
+Prise en charge d'IPv6
+Assistance plateforme VPS 24h/24 et 7j/7
+
+5. Ajoute un nouveau service (nouvelle page): Serveur Cloud (il s'agit de serveur cloud géré, il faut expliquer, toute la maintenance est gérée par Spiderhoster), avec ses packages:
+
+Bronze
+À partir de
+CFA52000 FCFA
+Mensuel
+Sites Illimités
+2 Core De Processeur
+4 GB DD4R De Mémoire
+80 GB SSD De Stockage
+Bande Passante 4To
+Control Panel Moderne
+Support&MAJ De Sécurité
+
+URL: https://portail.spiderhoster.com/index.php?rp=/store/serveurs-cloud-geres/vpsg-2cores
+
+Argent
+À partir de
+CFA104900 FCFA
+Mensuel
+Sites Illimités
+4 Core De Processeur
+8 GB DD4R De Mémoire
+160 GB SSD De Stockage
+Bande Passante 5To
+Control Panel Moderne
+Support&MAJ De Sécurité
+
+URL: https://portail.spiderhoster.com/index.php?rp=/store/serveurs-cloud-geres/vpsg-4cores
+
+Or
+À partir de
+CFA157500 FCFA
+Mensuel
+Sites Illimités
+8 Core De Processeur
+16 GB DD4R De Mémoire
+320 GB SSD De Stockage
+Bande Passante 10To
+Control Panel Moderne
+Support&MAJ De Sécurité
+
+URL: https://portail.spiderhoster.com/index.php?rp=/store/serveurs-cloud-geres/or
+
+Ces URLs des boutons "Choisir" doit aussi respecter la même configuration localisée et devise des autres services (j'espère que tu comprends ce que je veux dire)
+
+Commun à ces trois forfaits Cloud:
+
+Fonctionnalités:
+Aucune limite de site Web
+Panneau de commande
+CDN et cache Edge gratuits
+Migrations sans stress
+Sauvegardes GRATUITES
+SSL illimité
+Boîtes aux lettres ILLIMITÉES
+Suite d'accélération Web GRATUITE
+Assistant IA vingt
+
+Assistance et service:
+Assistance premium 24h/24 et 7j/7
+Garantie de disponibilité de 99,99 %
+Centres de données mondiaux
+Hébergement vert
+
+Outils de développement puissants:
+Bases de données ILLIMITÉES
+Travailleurs PHP illimités
+PHP-FPM optimisé
+PHP OPCache
+Plusieurs versions de PHP
+Cache ElasticSearch et Redis GRATUIT
+Accès SSH et SFTP
+Tâches Cron ILLIMITÉES
+Comptes FTP/SFTP ILLIMITÉS
+Git Contrôle de version
+Gestion DNS complète
+Gestionnaire de fichiers intégré
+Outils WordPress, Magento et Laravel
+
+Sécurité avancée:
+Protection DDoS pour entreprises
+Pare-feu d'application Web
+Protection anti-bots
+Analyse automatique des logiciels malveillants
+Verrouillage FTP
+Authentification à deux facteurs
+Protection contre les attaques par force brute
+
+6. Met à jour la versions anglaise aussi.
+
+7. Après avoir appliqua les nouveaux tarifs en FCFA, converti aussi ces prix pour les devises dollar et euro.
+
+8. Vérifie le réferncement du site: la version FCFA doit ciblé en priorité le Gabon et en général l'Afrique centrale. Les version dollar et euro doivent cibler le reste du monde.
+
+9.Met à jour le Calculateur (https://www.spiderhoster.com/calculateur) en fonction de ces mises à jour.
+
+10. Met à jour le sitemap si nécessaire
