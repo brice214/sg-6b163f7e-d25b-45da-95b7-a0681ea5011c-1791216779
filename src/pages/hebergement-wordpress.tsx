@@ -12,8 +12,9 @@ const forfaits: PricingPlan[] = [
   {
     name: "WP Lanceur",
     description: "Parfait pour débuter avec WordPress",
-    priceMonthly: "4700",
-    priceAnnually: "56400",
+    priceMonthly: "1490",
+    priceAnnually: "17880",
+    renewalMonthly: "3590",
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-lanceur&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-lanceur&billingcycle=annually",
     features: [
@@ -32,8 +33,10 @@ const forfaits: PricingPlan[] = [
   {
     name: "WP Pro",
     description: "Pour sites professionnels performants",
-    priceMonthly: "6200",
-    priceAnnually: "74400",
+    priceMonthly: "2990",
+    priceAnnually: "35880",
+    renewalMonthly: "4890",
+    freeDomainFirstYear: true,
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-pro&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-pro&billingcycle=annually",
     features: [
@@ -53,8 +56,10 @@ const forfaits: PricingPlan[] = [
   {
     name: "WP Premium",
     description: "Performance maximale pour WordPress",
-    priceMonthly: "10500",
-    priceAnnually: "126000",
+    priceMonthly: "4990",
+    priceAnnually: "59880",
+    renewalMonthly: "7990",
+    freeDomainFirstYear: true,
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-premium&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-premium&billingcycle=annually",
     features: [
@@ -145,7 +150,7 @@ export default function HebergementWordPress() {
     <>
       <SEO
         title="Hébergement WordPress Gabon | Optimisé & Ultra-Rapide - SPIDERHOSTER"
-        description="Hébergement WordPress au Gabon dès 4 700 FCFA/mois : cache avancé, staging, mises à jour automatiques, WP Manager. Installation en 5 secondes."
+        description="Hébergement WordPress au Gabon dès 1 490 FCFA/mois : cache avancé, staging, mises à jour automatiques, WP Manager. Installation en 5 secondes."
         url="https://spiderhoster.com/hebergement-wordpress"
       />
       <SpiderWeb />
