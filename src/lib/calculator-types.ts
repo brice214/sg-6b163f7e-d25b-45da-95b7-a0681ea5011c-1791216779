@@ -26,15 +26,19 @@ export interface CalculatorAnswers {
 }
 
 export type PlanType = 
-  | "starter"
-  | "evolution"
-  | "premium"
+  | "web-lanceur"
+  | "web-business"
+  | "web-pro"
+  | "web-premium"
   | "wp-lanceur"
   | "wp-pro"
   | "wp-premium"
   | "vps-start"
   | "vps-business"
-  | "vps-performance";
+  | "vps-performance"
+  | "cloud-bronze"
+  | "cloud-argent"
+  | "cloud-or";
 
 export interface PlanRecommendation {
   plan: PlanType;

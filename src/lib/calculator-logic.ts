@@ -1,133 +1,44 @@
 import type { CalculatorAnswers, PlanRecommendation, PlanType } from "./calculator-types";
-
-const PLANS = {
-  // Hébergement Web
-  starter: {
-    name: "Starter",
-    category: "Hébergement Web",
-    price: 3050,
-    storage: "2 GB",
-    traffic: "Illimité",
-    emails: 10,
-    databases: 1,
-    features: ["SSL gratuit", "WordPress optimisé", "Support 24/7"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/starter",
-  },
-  evolution: {
-    name: "Evolution",
-    category: "Hébergement Web",
-    price: 5800,
-    storage: "300 GB",
-    traffic: "Illimité",
-    emails: 20,
-    databases: 4,
-    features: ["SSL gratuit", "WordPress optimisé", "Support 24/7"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/evolution",
-  },
-  premium: {
-    name: "Premium",
-    category: "Hébergement Web",
-    price: 7500,
-    storage: "500 GB",
-    traffic: "Illimité",
-    emails: 30,
-    databases: 10,
-    features: ["SSL gratuit", "WordPress optimisé", "Support 24/7"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro",
-  },
-  
-  // Hébergement WordPress
-  "wp-lanceur": {
-    name: "WP Lanceur",
-    category: "WordPress",
-    price: 4700,
-    storage: "10 GB",
-    traffic: "Illimité",
-    emails: 10,
-    databases: 1,
-    features: ["SSL gratuit", "Mise en scène WordPress", "WP-CLI & SSH", "Support 24/7"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-lanceur",
-  },
-  "wp-pro": {
-    name: "WP Pro",
-    category: "WordPress",
-    price: 6200,
-    storage: "30 GB",
-    traffic: "Illimité",
-    emails: 20,
-    databases: 1,
-    features: ["SSL gratuit", "Mise en scène WordPress", "WP-CLI & SSH", "Support 24/7"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-pro",
-  },
-  "wp-premium": {
-    name: "WP Premium",
-    category: "WordPress",
-    price: 10500,
-    storage: "Illimité",
-    traffic: "Illimité",
-    emails: 30,
-    databases: 1,
-    features: ["SSL gratuit", "Mise en scène WordPress", "WP-CLI & SSH", "Support 24/7"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-wordpress/wordpress-premium",
-  },
-  
-  // VPS
-  "vps-start": {
-    name: "VPS Start",
-    category: "VPS",
-    price: 23900,
-    storage: "50 GB SSD",
-    traffic: "Illimité",
-    emails: "Illimité",
-    cpu: "2 cores",
-    ram: "2 GB",
-    features: ["Accès root SSH", "Anti-DDoS 1Tbit/s+", "RAID matériel", "Approvisionnement rapide"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/serveur-prive-virtuel/vps2",
-  },
-  "vps-business": {
-    name: "VPS Business",
-    category: "VPS",
-    price: 37900,
-    storage: "75 GB SSD",
-    traffic: "Illimité",
-    emails: "Illimité",
-    cpu: "4 cores",
-    ram: "4 GB",
-    features: ["Accès root SSH", "Anti-DDoS 1Tbit/s+", "RAID matériel", "Approvisionnement rapide"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/serveur-prive-virtuel/vps4",
-  },
-  "vps-performance": {
-    name: "VPS Performance",
-    category: "VPS",
-    price: 70900,
-    storage: "100 GB SSD",
-    traffic: "Illimité",
-    emails: "Illimité",
-    cpu: "6 cores",
-    ram: "8 GB",
-    features: ["Accès root SSH", "Anti-DDoS 1Tbit/s+", "RAID matériel", "Approvisionnement rapide"],
-    url: "https://portail.spiderhoster.com/index.php?rp=/store/serveur-prive-virtuel/vps6-1",
-  },
-};
+import { PLANS } from "./calculator-plans";
 
 export function calculateRecommendation(answers: CalculatorAnswers): PlanRecommendation {
   const { projectType, traffic, features, technicalLevel } = answers;
 
-  let recommendedPlan: PlanType = "starter";
+  let recommendedPlan: PlanType = "web-lanceur";
   const reasons: string[] = [];
   let confidence = 90;
-  
-  const needsWordPress = features?.includes("wordpress") || false;
 
-  // Logique principale de recommandation
-  if (projectType === "webapp" || technicalLevel === "advanced") {
-    recommendedPlan = "vps-business";
-    reasons.push("Application web nécessite des ressources dédiées VPS");
-    reasons.push("4 cores CPU + 4 GB RAM pour applications performantes");
-    reasons.push("Accès root complet pour configuration avancée");
+  const needsWordPress = features?.includes("wordpress") || false;
+  const needsPowerfulInfra = projectType === "webapp" || traffic === "massive" || traffic === "very-high";
+
+  if (needsPowerfulInfra && technicalLevel === "advanced") {
+    if (traffic === "massive") {
+      recommendedPlan = "vps-performance";
+      reasons.push("Profil technique avancé + trafic massif = VPS Performance");
+      reasons.push("6 cores CPU + 8 GB RAM, accès root complet pour configuration sur-mesure");
+    } else {
+      recommendedPlan = "vps-business";
+      reasons.push("Profil technique avancé = VPS non géré pour un contrôle total");
+      reasons.push("4 cores CPU + 4 GB RAM, accès root SSH complet");
+    }
+    confidence = 96;
+  } else if (needsPowerfulInfra) {
+    if (traffic === "massive") {
+      recommendedPlan = "cloud-or";
+      reasons.push("Trafic massif sans gestion technique = Serveur Cloud Or, entièrement géré");
+      reasons.push("8 vCPU + 16 GB RAM, maintenance et sécurité assurées par notre équipe");
+    } else {
+      recommendedPlan = "cloud-argent";
+      reasons.push(
+        projectType === "webapp"
+          ? "Application web avec maintenance assurée par notre équipe (Serveur Cloud géré)"
+          : "Fort trafic sans gestion technique = Serveur Cloud géré"
+      );
+      reasons.push("4 vCPU + 8 GB RAM, aucune compétence technique requise");
+    }
+    reasons.push("Mises à jour de sécurité automatiques et supervision 24/7");
     confidence = 95;
   } else if (projectType === "ecommerce") {
-    // Toujours recommander WordPress + WooCommerce pour l'e-commerce
     if (traffic === "low" || traffic === "medium") {
       recommendedPlan = "wp-pro";
       reasons.push("WordPress + WooCommerce recommandé pour votre boutique en ligne");
@@ -138,26 +49,15 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
       reasons.push("Espace illimité pour produits et médias");
       confidence = 98;
     }
-  } else if (traffic === "massive" || traffic === "very-high") {
-    if (needsWordPress) {
-      recommendedPlan = "wp-premium";
-      reasons.push("Trafic massif = WordPress Premium avec espace illimité");
-      reasons.push("Performance maximale même aux heures de pointe");
-    } else {
-      recommendedPlan = "premium";
-      reasons.push(`Trafic de ${traffic === "massive" ? "+200K" : "50-200K"} visiteurs/mois = Premium`);
-      reasons.push("500 GB stockage + ressources optimales");
-    }
-    confidence = 95;
   } else if (traffic === "high") {
     if (needsWordPress) {
       recommendedPlan = "wp-pro";
       reasons.push("10-50K visiteurs/mois = WP Pro recommandé");
       reasons.push("30 GB + outils de gestion WordPress avancés");
     } else {
-      recommendedPlan = "evolution";
-      reasons.push("10-50K visiteurs/mois = Evolution recommandé");
-      reasons.push("300 GB pour croissance future");
+      recommendedPlan = "web-pro";
+      reasons.push("10-50K visiteurs/mois = Pro recommandé");
+      reasons.push("500 GB pour croissance future");
     }
   } else if (traffic === "medium") {
     if (needsWordPress) {
@@ -165,60 +65,51 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
       reasons.push("1-10K visiteurs/mois idéal pour WP Lanceur");
       reasons.push("Hébergement WordPress optimisé à prix accessible");
     } else {
-      recommendedPlan = "evolution";
-      reasons.push("1-10K visiteurs/mois = Evolution recommandé");
+      recommendedPlan = "web-business";
+      reasons.push("1-10K visiteurs/mois = Business recommandé");
       reasons.push("Équilibre parfait performance/prix");
     }
   } else {
-    // traffic === "low"
     if (needsWordPress) {
-      if (projectType === "blog" || projectType === "community") {
-        recommendedPlan = "wp-lanceur";
-        reasons.push("Blog/communauté WordPress à petit budget");
-        reasons.push("10 GB suffisant pour démarrer");
-      } else {
-        recommendedPlan = "wp-lanceur";
-        reasons.push("WordPress optimisé pour site vitrine");
-      }
+      recommendedPlan = "wp-lanceur";
+      reasons.push(
+        projectType === "blog" || projectType === "community"
+          ? "Blog/communauté WordPress à petit budget"
+          : "WordPress optimisé pour site vitrine"
+      );
+      reasons.push("10 GB suffisant pour démarrer");
+    } else if (projectType === "blog" || projectType === "community") {
+      recommendedPlan = "web-business";
+      reasons.push("Blog/communauté va croître rapidement");
+      reasons.push("Business offre marge de croissance confortable");
     } else {
-      if (projectType === "blog" || projectType === "community") {
-        recommendedPlan = "evolution";
-        reasons.push("Blog/communauté va croître rapidement");
-        reasons.push("Evolution offre marge de croissance confortable");
-      } else {
-        recommendedPlan = "starter";
-        reasons.push("Trafic modéré = Starter suffisant pour démarrer");
-        reasons.push("2 GB pour site vitrine simple");
-      }
+      recommendedPlan = "web-lanceur";
+      reasons.push("Trafic modéré = Lanceur suffisant pour démarrer");
+      reasons.push("2 GB pour site vitrine simple");
     }
   }
 
-  // Ajustements basés sur fonctionnalités
   const needsCDN = features?.includes("cdn") || false;
   const needsPriority = features?.includes("priority") || false;
 
-  if ((needsCDN || needsPriority) && recommendedPlan === "starter") {
-    recommendedPlan = "evolution";
+  if ((needsCDN || needsPriority) && recommendedPlan === "web-lanceur") {
+    recommendedPlan = "web-business";
     reasons.push("Fonctionnalités avancées requises");
     confidence = 88;
   }
 
-  // Construire la recommandation
   const plan = PLANS[recommendedPlan];
-  const featuresList: string[] = [
-    `${plan.storage} stockage`,
-    `${plan.traffic} bande passante`,
-  ];
-  
+  const featuresList: string[] = [`${plan.storage} stockage`, `${plan.traffic} bande passante`];
+
   if ("cpu" in plan) {
-    featuresList.unshift(`${("cpu" in plan ? plan.cpu : "")} CPU`, `${("ram" in plan ? plan.ram : "")} RAM`);
+    featuresList.unshift(`${plan.cpu} CPU`, `${plan.ram} RAM`);
   } else {
     featuresList.push(`${plan.emails} comptes emails`);
     if ("databases" in plan) {
       featuresList.push(`${plan.databases} base(s) de données`);
     }
   }
-  
+
   const result: PlanRecommendation = {
     plan: recommendedPlan,
     planName: plan.name,
@@ -229,69 +120,47 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
     alternatives: [],
   };
 
-  // Alternatives basées sur le plan recommandé
-  if (recommendedPlan === "starter") {
-    result.alternatives.push({
-      plan: "evolution",
-      reason: "Marge de croissance recommandée (300 GB vs 2 GB)",
-    });
-  } else if (recommendedPlan === "evolution") {
+  if (recommendedPlan === "web-lanceur") {
+    result.alternatives.push({ plan: "web-business", reason: "Marge de croissance recommandée (300 GB vs 2 GB)" });
+  } else if (recommendedPlan === "web-business") {
     result.alternatives.push(
-      {
-        plan: "starter",
-        reason: "Plus économique si budget très serré (2 GB)",
-      },
-      {
-        plan: "premium",
-        reason: "Plus de puissance si croissance rapide prévue (500 GB)",
-      }
+      { plan: "web-lanceur", reason: "Plus économique si budget très serré (2 GB)" },
+      { plan: "web-pro", reason: "Plus de puissance si croissance rapide prévue (500 GB)" }
     );
-  } else if (recommendedPlan === "premium") {
-    result.alternatives.push({
-      plan: "evolution",
-      reason: "Suffisant si trafic surestimé (300 GB)",
-    });
+  } else if (recommendedPlan === "web-pro") {
+    result.alternatives.push(
+      { plan: "web-business", reason: "Suffisant si trafic surestimé (300 GB)" },
+      { plan: "web-premium", reason: "Espace illimité + 5 domaines supplémentaires" }
+    );
+  } else if (recommendedPlan === "web-premium") {
+    result.alternatives.push({ plan: "web-pro", reason: "Suffisant si besoins surestimés (500 GB)" });
   } else if (recommendedPlan === "wp-lanceur") {
-    result.alternatives.push({
-      plan: "wp-pro",
-      reason: "Plus d'espace si beaucoup de médias (30 GB vs 10 GB)",
-    });
+    result.alternatives.push({ plan: "wp-pro", reason: "Plus d'espace si beaucoup de médias (30 GB vs 10 GB)" });
   } else if (recommendedPlan === "wp-pro") {
     result.alternatives.push(
-      {
-        plan: "wp-lanceur",
-        reason: "Plus économique pour démarrer (10 GB)",
-      },
-      {
-        plan: "wp-premium",
-        reason: "Espace illimité si forte croissance prévue",
-      }
+      { plan: "wp-lanceur", reason: "Plus économique pour démarrer (10 GB)" },
+      { plan: "wp-premium", reason: "Espace illimité si forte croissance prévue" }
     );
   } else if (recommendedPlan === "wp-premium") {
-    result.alternatives.push({
-      plan: "wp-pro",
-      reason: "Suffisant si trafic surestimé (30 GB)",
-    });
+    result.alternatives.push({ plan: "wp-pro", reason: "Suffisant si trafic surestimé (30 GB)" });
   } else if (recommendedPlan === "vps-business") {
-    result.alternatives.push(
-      {
-        plan: "vps-performance",
-        reason: "Maximum de puissance si infrastructure critique (6 cores, 8 GB RAM)",
-      }
-    );
+    result.alternatives.push({ plan: "vps-performance", reason: "Maximum de puissance si infrastructure critique (6 cores, 8 GB RAM)" });
   } else if (recommendedPlan === "vps-performance") {
-    result.alternatives.push({
-      plan: "vps-business",
-      reason: "Suffisant si besoins surestimés (4 cores, 4 GB RAM)",
-    });
+    result.alternatives.push({ plan: "vps-business", reason: "Suffisant si besoins surestimés (4 cores, 4 GB RAM)" });
+  } else if (recommendedPlan === "cloud-argent") {
+    result.alternatives.push(
+      { plan: "cloud-bronze", reason: "Plus économique pour démarrer (2 vCPU, 4 GB RAM)" },
+      { plan: "cloud-or", reason: "Puissance maximale si fort trafic prévu (8 vCPU, 16 GB RAM)" }
+    );
+  } else if (recommendedPlan === "cloud-or") {
+    result.alternatives.push({ plan: "cloud-argent", reason: "Suffisant si besoins surestimés (4 vCPU, 8 GB RAM)" });
   }
 
-  // Upgrade suggéré
-  if (recommendedPlan === "evolution" && !needsPriority) {
+  if (recommendedPlan === "web-business" && !needsPriority) {
     result.upgrade = {
-      plan: "premium",
+      plan: "web-pro",
       reason: "500 GB + 30 emails + 10 bases de données",
-      extraCost: PLANS.premium.price - PLANS.evolution.price,
+      extraCost: PLANS["web-pro"].price - PLANS["web-business"].price,
     };
   } else if (recommendedPlan === "wp-pro") {
     result.upgrade = {
@@ -305,11 +174,16 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
       reason: "Plus de puissance : 6 cores CPU + 8 GB RAM",
       extraCost: PLANS["vps-performance"].price - PLANS["vps-business"].price,
     };
+  } else if (recommendedPlan === "cloud-argent") {
+    result.upgrade = {
+      plan: "cloud-or",
+      reason: "Plus de puissance : 8 vCPU + 16 GB RAM",
+      extraCost: PLANS["cloud-or"].price - PLANS["cloud-argent"].price,
+    };
   }
 
-  // Warning si sous-dimensionné
-  if (recommendedPlan === "starter" && (traffic === "medium" || projectType === "ecommerce")) {
-    result.warning = "Ce forfait pourrait être insuffisant si votre trafic augmente rapidement. Evolution recommandé.";
+  if (recommendedPlan === "web-lanceur" && (traffic === "medium" || projectType === "ecommerce")) {
+    result.warning = "Ce forfait pourrait être insuffisant si votre trafic augmente rapidement. Business recommandé.";
   } else if (recommendedPlan === "wp-lanceur" && traffic === "high") {
     result.warning = "10 GB pourrait être limité avec ce trafic. WP Pro ou Premium recommandé.";
   }
@@ -323,8 +197,9 @@ export function getPlanDetails(plan: PlanType) {
 
 const CATEGORY_PAGE_MAP: Record<string, string> = {
   "Hébergement Web": "/hebergement-web",
-  "WordPress": "/hebergement-wordpress",
-  "VPS": "/hebergement-vps",
+  WordPress: "/hebergement-wordpress",
+  VPS: "/hebergement-vps",
+  "Serveur Cloud": "/serveurs-cloud",
 };
 
 export function getPlanPageUrl(plan: PlanType): string {
