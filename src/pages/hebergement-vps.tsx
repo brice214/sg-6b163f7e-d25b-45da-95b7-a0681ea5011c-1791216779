@@ -6,7 +6,7 @@ import { PageHero } from "@/components/shared/PageHero";
 import { FeatureGrid, type FeatureItem } from "@/components/shared/FeatureGrid";
 import { PricingSection, type PricingPlan } from "@/components/shared/PricingSection";
 import { PageFAQ, type FAQItem } from "@/components/shared/PageFAQ";
-import { Server, Cpu, HardDrive, Network, Shield, Zap, LayoutDashboard, Terminal } from "lucide-react";
+import { Server, Cpu, HardDrive, Network, Shield, Zap, LayoutDashboard, Terminal, Info, Headphones } from "lucide-react";
 
 const commonFeatures = [
   "Stockage SSD d'entreprise",
@@ -145,6 +145,29 @@ const faq: FAQItem[] = [
   },
 ];
 
+const commonVpsFeatures: FeatureItem[] = [
+  {
+    icon: Terminal,
+    title: "Accès root complet",
+    description: "Contrôle total et sans restriction de votre serveur via un accès administrateur root",
+  },
+  {
+    icon: LayoutDashboard,
+    title: "Panneau WHM/cPanel",
+    description: "Licence WHM/cPanel disponible en option pour administrer facilement votre VPS",
+  },
+  {
+    icon: Network,
+    title: "Prise en charge IPv6",
+    description: "Compatibilité complète avec le protocole IPv6 en complément de votre IPv4 dédiée",
+  },
+  {
+    icon: Headphones,
+    title: "Assistance 24/7",
+    description: "Une équipe technique disponible à tout moment pour l'infrastructure de votre VPS",
+  },
+];
+
 export default function HebergementVPS() {
   return (
     <>
@@ -234,6 +257,17 @@ export default function HebergementVPS() {
           </div>
         </section>
 
+        <section className="pt-4 pb-0">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto flex items-start gap-3 rounded-xl border border-accent/30 bg-accent/5 p-4">
+              <Info className="h-5 w-5 text-accent flex-shrink-0 mt-0.5" />
+              <p className="text-sm text-foreground/80">
+                <strong className="text-foreground">VPS non managés :</strong> vous disposez d&apos;un accès root complet et êtes responsable de la gestion de votre serveur (système, sécurité applicative, mises à jour). Notre support reste disponible 24/7 pour toute question liée à l&apos;infrastructure.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <PricingSection
           id="offres"
           badgeLabel="Nos Forfaits"
@@ -241,6 +275,13 @@ export default function HebergementVPS() {
           subtitle="Des ressources dédiées adaptées à la croissance de votre infrastructure"
           plans={forfaits}
           footnote="💳 Paiements acceptés : Airtel Money, Moov Money, Carte bancaire, Virement, Chèque, Espèces"
+        />
+        <FeatureGrid
+          badgeLabel="Inclus Partout"
+          title="Fonctionnalités communes à"
+          highlight="tous les VPS"
+          subtitle="Chaque forfait VPS inclut ces fonctionnalités, sans exception"
+          features={commonVpsFeatures}
         />
         <PageFAQ
           badgeLabel="FAQ"
