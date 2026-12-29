@@ -12,6 +12,7 @@ const planData = [
   {
     priceMonthly: "990",
     priceAnnually: "11880",
+    renewalMonthly: "1590",
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/lanceur&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/lanceur&billingcycle=annually",
     popular: false,
@@ -19,6 +20,7 @@ const planData = [
   {
     priceMonthly: "1790",
     priceAnnually: "21480",
+    renewalMonthly: "3590",
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/business&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/business&billingcycle=annually",
     popular: true,
@@ -26,6 +28,7 @@ const planData = [
   {
     priceMonthly: "2890",
     priceAnnually: "34680",
+    renewalMonthly: "4940",
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=annually",
     popular: false,
@@ -36,6 +39,7 @@ export function Offers() {
   const [isAnnual, setIsAnnual] = useState(false);
   const { locale, withPortalParams, formatPlanPrice } = useLanguage();
   const content = getHomepageContent(locale).offers;
+  const thenLabel = locale === "en" ? "Then" : "Puis";
 
   const plans = content.plans.map((plan, index) => ({
     ...plan,
@@ -118,6 +122,11 @@ export function Offers() {
             const priceValue = formatPlanPrice(parsePriceToNumber(rawPrice));
             const rawUrl = isAnnual ? plan.urlAnnually : plan.urlMonthly;
             const finalUrl = withPortalParams(rawUrl);
+            const periodLabel = isAnnual ? content.perYear : content.perMonth;
+            const renewalRaw = plan.renewalMonthly
+              ? parsePriceToNumber(plan.renewalMonthly) * (isAnnual ? 12 : 1)
+              : null;
+            const renewalValue = renewalRaw ? formatPlanPrice(renewalRaw) : null;
 
             return (
               <div
@@ -146,8 +155,13 @@ export function Offers() {
                       <span className="text-gray-300">{priceValue.label}</span>
                     </div>
                     <p className="text-xs text-gray-400 mt-1">
-                      {isAnnual ? content.perYear : content.perMonth}
+                      {periodLabel}
                     </p>
+                    {renewalValue && (
+                      <p className="text-xs text-gray-400 mt-1">
+                        {thenLabel} {renewalValue.amount}{renewalValue.label}{periodLabel}
+                      </p>
+                    )}
                   </div>
 
                   <ul className="space-y-3 mb-8 flex-grow">
