@@ -10,12 +10,13 @@ import { Check, Server, Globe, Shield, Zap, HardDrive, Clock } from "lucide-reac
 
 const forfaits: PricingPlan[] = [
   {
-    name: "Starter",
+    name: "Lanceur",
     description: "Parfait pour débuter",
-    priceMonthly: "3050",
-    priceAnnually: "36600",
-    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/starter&billingcycle=monthly",
-    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/starter&billingcycle=annually",
+    priceMonthly: "990",
+    priceAnnually: "11880",
+    renewalMonthly: "1590",
+    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/lanceur&billingcycle=monthly",
+    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/lanceur&billingcycle=annually",
     features: [
       "2 GB Espace Web",
       "Bande passante Illimitée",
@@ -28,12 +29,14 @@ const forfaits: PricingPlan[] = [
     ],
   },
   {
-    name: "Evolution",
+    name: "Business",
     description: "Notre meilleure offre",
-    priceMonthly: "5800",
-    priceAnnually: "69600",
-    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/evolution&billingcycle=monthly",
-    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/evolution&billingcycle=annually",
+    priceMonthly: "1790",
+    priceAnnually: "21480",
+    renewalMonthly: "3590",
+    freeDomainFirstYear: true,
+    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/business&billingcycle=monthly",
+    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/business&billingcycle=annually",
     features: [
       "300 GB Espace Web",
       "Bande passante Illimitée",
@@ -47,10 +50,12 @@ const forfaits: PricingPlan[] = [
     popular: true,
   },
   {
-    name: "Premium",
+    name: "Pro",
     description: "Performance maximale",
-    priceMonthly: "7500",
-    priceAnnually: "90000",
+    priceMonthly: "2890",
+    priceAnnually: "34680",
+    renewalMonthly: "4940",
+    freeDomainFirstYear: true,
     urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=monthly",
     urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/pro&billingcycle=annually",
     features: [
@@ -59,6 +64,27 @@ const forfaits: PricingPlan[] = [
       "10 Base de données",
       "10 Sous-domaine",
       "30 Comptes Emails",
+      "Certificat SSL Gratuit",
+      "WordPress Optimisé",
+      "Support 24/7",
+    ],
+  },
+  {
+    name: "Premium",
+    description: "Pour les projets exigeants",
+    priceMonthly: "6590",
+    priceAnnually: "79080",
+    renewalMonthly: "8950",
+    freeDomainFirstYear: true,
+    urlMonthly: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/premium&billingcycle=monthly",
+    urlAnnually: "https://portail.spiderhoster.com/index.php?rp=/store/hebergement-web/premium&billingcycle=annually",
+    features: [
+      "Espace web Illimité",
+      "Bande passante Illimitée",
+      "Bases de données Illimitées",
+      "Sous-domaines Illimités",
+      "5 Domaines supplémentaires",
+      "Comptes Emails Illimités",
       "Certificat SSL Gratuit",
       "WordPress Optimisé",
       "Support 24/7",
@@ -139,7 +165,7 @@ export default function HebergementWeb() {
     <>
       <SEO
         title="Hébergement Web Gabon | SSL Gratuit, CDN & 99.9% Uptime - SPIDERHOSTER"
-        description="Hébergement web au Gabon dès 3 050 FCFA/mois : SSL gratuit, CDN mondial, protection DDoS, migration gratuite. Support 24/7 à Libreville. Devis gratuit."
+        description="Hébergement web au Gabon dès 990 FCFA/mois : SSL gratuit, CDN mondial, protection DDoS, migration gratuite. Support 24/7 à Libreville. Devis gratuit."
         url="https://spiderhoster.com/hebergement-web"
       />
       <SpiderWeb />

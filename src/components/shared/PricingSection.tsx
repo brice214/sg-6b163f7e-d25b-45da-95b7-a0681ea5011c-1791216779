@@ -15,6 +15,8 @@ export interface PricingPlan {
   priceAnnually?: string;
   urlMonthly?: string;
   urlAnnually?: string;
+  renewalMonthly?: string;
+  freeDomainFirstYear?: boolean;
   features: string[];
   popular?: boolean;
 }
@@ -47,6 +49,12 @@ export function PricingSection({
   const chooseLabel = locale === "en" ? "Choose " : "Choisir ";
   const perMonthLabel = locale === "en" ? "/month" : "/mois";
   const perYearLabel = locale === "en" ? "/year" : "/an";
+  const thenLabel = locale === "en" ? "Then" : "Puis";
+  const freeDomainLabel =
+    locale === "en"
+      ? "\ud83c\udf81 Free domain name for the first year"
+      : "\ud83c\udf81 Nom de domaine gratuit la 1\u00e8re ann\u00e9e";
+  const gridColsClass = plans.length >= 4 ? "sm:grid-cols-2 lg:grid-cols-4 max-w-7xl" : "md:grid-cols-3 max-w-6xl";
 
   return (
     <section id={id} className="py-20 lg:py-32 bg-gradient-to-b from-background to-muted/20">
@@ -82,13 +90,17 @@ export function PricingSection({
           )}
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className={`grid ${gridColsClass} gap-8 mx-auto`}>
           {plans.map((plan) => {
             const rawPrice = billingToggle ? (isAnnual ? plan.priceAnnually : plan.priceMonthly) : plan.price;
             const displayPeriod = billingToggle ? (isAnnual ? perYearLabel : perMonthLabel) : plan.period;
             const rawUrl = billingToggle ? (isAnnual ? plan.urlAnnually : plan.urlMonthly) : plan.url;
             const displayUrl = rawUrl ? withPortalParams(rawUrl) : rawUrl;
             const priceValue = formatPlanPrice(parsePriceToNumber(rawPrice || "0"));
+            const renewalRaw = plan.renewalMonthly
+              ? parsePriceToNumber(plan.renewalMonthly) * (isAnnual ? 12 : 1)
+              : null;
+            const renewalValue = renewalRaw ? formatPlanPrice(renewalRaw) : null;
 
             return (
               <div key={plan.name} className={`relative group ${plan.popular ? "md:-mt-4" : ""}`}>
@@ -120,6 +132,14 @@ export function PricingSection({
                       <span className="text-gray-300">{priceValue.label}</span>
                     </div>
                     <p className="text-xs text-gray-400 mt-1">{displayPeriod}</p>
+                    {renewalValue && (
+                      <p className="text-xs text-gray-400 mt-1">
+                        {thenLabel} {renewalValue.amount}{renewalValue.label}{displayPeriod}
+                      </p>
+                    )}
+                    {billingToggle && isAnnual && plan.freeDomainFirstYear && (
+                      <p className="text-xs text-accent font-semibold mt-2">{freeDomainLabel}</p>
+                    )}
                   </div>
 
                   <ul className="space-y-3 mb-8 flex-grow">
