@@ -44,9 +44,9 @@ export default function Domaines() {
       name: ".GA",
       description: "Extension nationale du Gabon",
       priceFirst: "17,000",
-      priceRenewal: "17,000",
+      priceRenewal: "20,000",
       popular: false,
-      savings: "Prix fixe"
+      savings: null
     }
   ];
 
