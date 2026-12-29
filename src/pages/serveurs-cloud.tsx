@@ -7,6 +7,9 @@ import { FeatureGrid, type FeatureItem } from "@/components/shared/FeatureGrid";
 import { PricingSection, type PricingPlan } from "@/components/shared/PricingSection";
 import { IncludedFeaturesSection, type FeatureCategory } from "@/components/shared/IncludedFeaturesSection";
 import { PageFAQ, type FAQItem } from "@/components/shared/PageFAQ";
+import { Badge } from "@/components/ui/badge";
+import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@/components/ui/table";
+import Link from "next/link";
 import { Cloud, Wrench, Gauge, Globe2, Rocket, Headphones, Code2, ShieldCheck, Layers } from "lucide-react";
 
 const avantages: FeatureItem[] = [
@@ -177,6 +180,15 @@ const faq: FAQItem[] = [
   },
 ];
 
+const comparisonRows: { label: string; vps: string; cloud: string }[] = [
+  { label: "Gestion du serveur", vps: "À votre charge", cloud: "Assurée par notre équipe" },
+  { label: "Mises à jour de sécurité", vps: "Manuelles", cloud: "Automatiques" },
+  { label: "Supervision", vps: "Infrastructure uniquement", cloud: "Serveur complet, 24/7" },
+  { label: "Panneau de contrôle", vps: "En option (WHM/cPanel)", cloud: "Control Panel moderne inclus" },
+  { label: "Niveau technique requis", vps: "Avancé (administration système)", cloud: "Aucun" },
+  { label: "Idéal pour", vps: "Développeurs et administrateurs système", cloud: "Entreprises, sites à fort trafic, e-commerce" },
+];
+
 export default function ServeursCloud() {
   return (
     <>
@@ -214,6 +226,48 @@ export default function ServeursCloud() {
           subtitle="Concentrez-vous sur votre activité, nous nous occupons de l'infrastructure"
           features={avantages}
         />
+
+        <section className="py-20 lg:py-24 bg-muted/30">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <Badge variant="outline" className="mb-4 border-primary/30 text-primary">
+                Comparatif
+              </Badge>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-mono font-bold mb-4 text-foreground">
+                VPS non géré ou <span className="text-primary">Serveur Cloud géré</span> ?
+              </h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+                Choisissez la formule adaptée à votre niveau technique et au temps que vous souhaitez consacrer à la gestion de votre serveur
+              </p>
+            </div>
+            <div className="max-w-4xl mx-auto overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+              <Table>
+                <TableHeader>
+                  <TableRow>
+                    <TableHead className="text-foreground">Critère</TableHead>
+                    <TableHead className="text-muted-foreground">VPS non géré</TableHead>
+                    <TableHead className="bg-primary/5 text-primary font-bold">Serveur Cloud géré</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  {comparisonRows.map((row) => (
+                    <TableRow key={row.label}>
+                      <TableCell className="font-semibold text-foreground">{row.label}</TableCell>
+                      <TableCell className="text-muted-foreground">{row.vps}</TableCell>
+                      <TableCell className="bg-primary/5 font-medium text-foreground">{row.cloud}</TableCell>
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </div>
+            <div className="text-center mt-8">
+              <Link href="/hebergement-vps" className="text-sm font-semibold text-primary underline hover:no-underline">
+                Voir le détail de nos forfaits VPS non gérés →
+              </Link>
+            </div>
+          </div>
+        </section>
+
         <PricingSection
           id="offres"
           badgeLabel="Nos Forfaits"
