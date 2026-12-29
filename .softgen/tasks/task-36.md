@@ -37,7 +37,7 @@ Details complets (document source: uploads/doc_752d7933-97ce-4012-acd5-e6aacdb4e
 IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si pertinent, resumer le changement applique, puis ATTENDRE la validation explicite de l'utilisateur avant de cocher le point suivant et de continuer.
 
 ## Checklist
-- [ ] Point 1 - Hebergement Web: nouveaux tarifs Lanceur/Business/Pro + nouveau forfait Premium + note domaine gratuit annuel
+- [x] Point 1 - Hebergement Web: nouveaux tarifs Lanceur/Business/Pro + nouveau forfait Premium + note domaine gratuit annuel + fonctionnalites communes (vitesse/securite/messagerie/hebergement)
 - [ ] Point 2 - Hebergement WordPress: nouveaux tarifs WP Lanceur/Pro/Premium + note domaine gratuit annuel
 - [ ] Point 3 - Domaines: mise a jour carte .GA (17000/20000 FCFA)
 - [ ] Point 4 - VPS: mention non-gere + fonctionnalites communes
