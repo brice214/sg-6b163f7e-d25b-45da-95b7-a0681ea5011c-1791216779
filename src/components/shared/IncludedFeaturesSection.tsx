@@ -34,7 +34,7 @@ export function IncludedFeaturesSection({ badgeLabel, title, subtitle, categorie
             return (
               <div
                 key={category.title}
-                className={`rounded-2xl border border-border bg-gradient-to-br from-card to-muted/70 p-6 lg:p-8 shadow-sm ${
+                className={`rounded-2xl border border-border bg-gradient-to-br from-slate-100 to-primary/10 p-6 lg:p-8 shadow-sm ${
                   category.wide ? "md:col-span-2 lg:col-span-3" : ""
                 }`}
               >
