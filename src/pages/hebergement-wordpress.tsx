@@ -121,7 +121,7 @@ const faq: FAQItem[] = [
   },
   {
     question: "Qu'est-ce qu'un environnement de staging ?",
-    answer: "C'est une copie de votre site où vous pouvez tester vos modifications (thèmes, plugins, contenus) avant de les appliquer sur votre site en production. Disponible à partir du forfait Business.",
+    answer: "C'est une copie de votre site où vous pouvez tester vos modifications (thèmes, plugins, contenus) avant de les appliquer sur votre site en production. Disponible à partir du forfait WP Pro.",
   },
   {
     question: "Les mises à jour sont-elles automatiques ?",
