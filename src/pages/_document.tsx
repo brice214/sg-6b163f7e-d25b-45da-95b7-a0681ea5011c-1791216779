@@ -37,7 +37,7 @@ const organizationSchema = {
       telephone: "+24174436343",
       contactType: "customer service",
       areaServed: ["GA"],
-      availableLanguage: ["French"],
+      availableLanguage: ["French", "English"],
     },
   ],
   areaServed: [
@@ -69,7 +69,7 @@ export default function Document({ locale }: CustomDocumentProps) {
   return (
     <Html lang={locale}>
       <Head>
-        <SEOElements />
+        <SEOElements locale={locale} />
         <meta name="google-site-verification" content="Hy6HQlxCVL3HgF8dF5hFpZk03nupEdKSceZsPURTvv0" />
         <meta name="geo.region" content="GA" />
         <meta name="geo.placename" content="Libreville" />

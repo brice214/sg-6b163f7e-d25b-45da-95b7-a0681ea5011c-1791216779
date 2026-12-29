@@ -7,6 +7,7 @@ interface SEOProps {
   description?: string;
   image?: string;
   url?: string;
+  locale?: "fr" | "en";
 }
 
 // SEO elements that can be used in _document.tsx (returns JSX without Head wrapper)
@@ -15,7 +16,10 @@ export function SEOElements({
   description = "Hébergeur web n°1 au Gabon : hébergement Web, WordPress, VPS et noms de domaine. Infrastructure fiable à Libreville, support 24/7, paiement Airtel Money & Moov Money.",
   image = "/og-image.png",
   url,
+  locale = "fr",
 }: SEOProps) {
+  const ogLocale = locale === "en" ? "en_US" : "fr_FR";
+
   return (
     <>
       <title>{title}</title>
@@ -29,7 +33,7 @@ export function SEOElements({
       {image && <meta property="og:image" content={image} />}
       {url && <meta property="og:url" content={url} />}
       <meta property="og:type" content="website" />
-      <meta property="og:locale" content="fr_FR" />
+      <meta property="og:locale" content={ogLocale} />
       <meta property="og:site_name" content="SPIDERHOSTER" />
 
       {/* Twitter */}
@@ -71,7 +75,7 @@ export function SEO(props: SEOProps) {
 
   return (
     <Head>
-      <SEOElements {...props} />
+      <SEOElements {...props} locale={locale} />
       {hreflangLinks.map((link) => (
         <link key={link.hrefLang} rel="alternate" hrefLang={link.hrefLang} href={link.href} />
       ))}
