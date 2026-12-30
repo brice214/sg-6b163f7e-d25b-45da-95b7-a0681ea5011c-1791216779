@@ -42,7 +42,7 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - [x] Point 3 - Domaines: mise a jour carte .GA (17000/20000 FCFA)
 - [x] Point 4 - VPS: mention non-gere + fonctionnalites communes
 - [x] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises + navigation + lien croise depuis VPS + tableau comparatif VPS vs Cloud
-- [x] Point 6 - Duplication complete en anglais : creation de 5 pages (hebergement-web, hebergement-wordpress, hebergement-vps, serveurs-cloud, domaines) sous src/pages/en/ avec contenu entierement traduit + AVAILABLE_EN_PATHS mis a jour
+- [x] Point 6 - Duplication complete en anglais : creation de 7 pages (hebergement-web, hebergement-wordpress, hebergement-vps, serveurs-cloud, domaines, a-propos, contact) sous src/pages/en/ avec contenu entierement traduit + AVAILABLE_EN_PATHS mis a jour
 - [x] Point 7 - Conversion prix vers USD/EUR: deja en place via portal.ts + PricingSection (task-35), corrige le gap sur domaines.tsx (prix + CTA non brancees)
 - [x] Point 8 - SEO: og:locale dynamique corrige + Schema.org bilingue, structure existante (middleware region/langue, hreflang, page EN) deja coherente
 - [x] Point 9 - Calculateur: tarifs a jour tous services + logique Cloud/VPS selon profil technique + palier tres fort trafic (Premium) ajoute
