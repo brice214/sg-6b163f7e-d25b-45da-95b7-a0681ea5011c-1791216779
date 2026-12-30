@@ -1,7 +1,7 @@
 export type Region = "eu" | "africa";
 
 const XAF_PER_EUR = 655.957;
-const XAF_PER_USD = 610;
+const XAF_PER_USD = 617;
 
 export interface PortalParams {
   language: "english" | "french";
@@ -31,10 +31,10 @@ export function convertFromFcfa(
   region: Region
 ): { amount: number; symbol: string; code: string } {
   if (locale === "en") {
-    return { amount: Math.round(amountFcfa / XAF_PER_USD), symbol: "$", code: "USD" };
+    return { amount: Math.round((amountFcfa / XAF_PER_USD) * 100) / 100, symbol: "$", code: "USD" };
   }
   if (region === "eu") {
-    return { amount: Math.round(amountFcfa / XAF_PER_EUR), symbol: "\u20ac", code: "EUR" };
+    return { amount: Math.round((amountFcfa / XAF_PER_EUR) * 100) / 100, symbol: "\u20ac", code: "EUR" };
   }
   return { amount: amountFcfa, symbol: "FCFA", code: "XAF" };
 }
@@ -46,9 +46,13 @@ export function formatPlanPrice(
 ): { amount: string; label: string } {
   const { amount, symbol, code } = convertFromFcfa(amountFcfa, locale, region);
   const localeTag = locale === "en" ? "en-US" : "fr-FR";
+  const formatted =
+    code === "XAF"
+      ? amount.toLocaleString(localeTag)
+      : amount.toLocaleString(localeTag, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   return {
-    amount: amount.toLocaleString(localeTag),
-    label: code === "XAF" ? symbol : symbol,
+    amount: formatted,
+    label: symbol,
   };
 }
 
