@@ -46,7 +46,7 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - [x] Point 7 - Conversion prix vers USD/EUR: deja en place via portal.ts + PricingSection (task-35), corrige le gap sur domaines.tsx (prix + CTA non brancees)
 - [x] Point 8 - SEO: og:locale dynamique corrige + Schema.org bilingue, structure existante (middleware region/langue, hreflang, page EN) deja coherente
 - [x] Point 9 - Calculateur: tarifs a jour tous services + logique Cloud/VPS selon profil technique + palier tres fort trafic (Premium) ajoute
-- [ ] Point 10 - Mise a jour sitemap.xml
+- [x] Point 10 - Mise a jour sitemap.xml: ajout routes serveurs-cloud, calculateur, en
 
 ## Notes additionnelles
 - Correctif: page d'accueil (Offers.tsx) synchronisee avec forfaits Hebergement Web (4 forfaits dont Premium + prix de renouvellement "Puis X FCFA")
