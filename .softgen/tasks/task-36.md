@@ -41,12 +41,15 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - [x] Point 2 - Hebergement WordPress: nouveaux tarifs WP Lanceur/Pro/Premium + note domaine gratuit annuel + fonctionnalites communes (avancees WordPress + securite entreprise)
 - [x] Point 3 - Domaines: mise a jour carte .GA (17000/20000 FCFA)
 - [x] Point 4 - VPS: mention non-gere + fonctionnalites communes
-- [x] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises + navigation + lien croise depuis VPS
+- [x] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises + navigation + lien croise depuis VPS + tableau comparatif VPS vs Cloud
 - [ ] Point 6 - Repercuter tout en version anglaise
 - [x] Point 7 - Conversion prix vers USD/EUR: deja en place via portal.ts + PricingSection (task-35), corrige le gap sur domaines.tsx (prix + CTA non brancees)
 - [x] Point 8 - SEO: og:locale dynamique corrige + Schema.org bilingue, structure existante (middleware region/langue, hreflang, page EN) deja coherente
-- [ ] Point 9 - Mise a jour Calculateur
+- [x] Point 9 - Calculateur: tarifs a jour tous services + logique Cloud/VPS selon profil technique + palier tres fort trafic (Premium) ajoute
 - [ ] Point 10 - Mise a jour sitemap.xml
+
+## Notes additionnelles
+- Correctif: page d'accueil (Offers.tsx) synchronisee avec forfaits Hebergement Web (4 forfaits dont Premium + prix de renouvellement "Puis X FCFA")
 
 ## Acceptance
 - Chaque page affiche les tarifs 2027 exacts en FCFA, USD et EUR selon la devise selectionnee, sans regression visuelle ni fonctionnelle.
