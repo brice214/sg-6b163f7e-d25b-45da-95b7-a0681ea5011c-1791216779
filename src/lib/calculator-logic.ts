@@ -9,7 +9,7 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
   let confidence = 90;
 
   const needsWordPress = features?.includes("wordpress") || false;
-  const needsPowerfulInfra = projectType === "webapp" || traffic === "massive" || traffic === "very-high";
+  const needsPowerfulInfra = projectType === "webapp" || traffic === "massive";
 
   if (needsPowerfulInfra && technicalLevel === "advanced") {
     if (traffic === "massive") {
@@ -29,11 +29,7 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
       reasons.push("8 vCPU + 16 GB RAM, maintenance et sécurité assurées par notre équipe");
     } else {
       recommendedPlan = "cloud-argent";
-      reasons.push(
-        projectType === "webapp"
-          ? "Application web avec maintenance assurée par notre équipe (Serveur Cloud géré)"
-          : "Fort trafic sans gestion technique = Serveur Cloud géré"
-      );
+      reasons.push("Application web avec maintenance assurée par notre équipe (Serveur Cloud géré)");
       reasons.push("4 vCPU + 8 GB RAM, aucune compétence technique requise");
     }
     reasons.push("Mises à jour de sécurité automatiques et supervision 24/7");
@@ -49,6 +45,17 @@ export function calculateRecommendation(answers: CalculatorAnswers): PlanRecomme
       reasons.push("Espace illimité pour produits et médias");
       confidence = 98;
     }
+  } else if (traffic === "very-high") {
+    if (needsWordPress) {
+      recommendedPlan = "wp-premium";
+      reasons.push("50-200K visiteurs/mois nécessite des ressources illimitées");
+      reasons.push("WordPress Premium : stockage illimité, idéal pour forte audience");
+    } else {
+      recommendedPlan = "web-premium";
+      reasons.push("50-200K visiteurs/mois nécessite des ressources illimitées");
+      reasons.push("Premium : stockage illimité + 5 domaines supplémentaires");
+    }
+    confidence = 95;
   } else if (traffic === "high") {
     if (needsWordPress) {
       recommendedPlan = "wp-pro";
