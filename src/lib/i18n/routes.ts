@@ -1,6 +1,12 @@
 import type { Locale } from "@/lib/i18n/types";
 
-export const AVAILABLE_EN_PATHS: string[] = ["/", "/hebergement-web", "/hebergement-wordpress"];
+export const AVAILABLE_EN_PATHS: string[] = [
+  "/",
+  "/hebergement-web",
+  "/hebergement-wordpress",
+  "/hebergement-vps",
+  "/serveurs-cloud",
+];
 
 function normalize(path: string): string {
   if (path === "/") return "/";
