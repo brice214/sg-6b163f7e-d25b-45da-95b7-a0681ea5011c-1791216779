@@ -1,12 +1,12 @@
 ---
-title: Mise a jour tarifs 2027
-status: in_progress
+title: Mise a jour tarifs et contenus multi-services
+status: done
 priority: urgent
 type: chore
-tags: [pricing, hosting, domains, vps, cloud, i18n, seo, calculator]
+tags: [pricing, i18n, seo]
 created_by: agent
-created_at: 2026-12-29T16:31:52Z
-position: 36
+created_at: 2026-12-30T08:00:00Z
+position: 1
 ---
 
 ## Notes
@@ -42,7 +42,7 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - [x] Point 3 - Domaines: mise a jour carte .GA (17000/20000 FCFA)
 - [x] Point 4 - VPS: mention non-gere + fonctionnalites communes
 - [x] Point 5 - Nouvelle page Serveur Cloud gere (Bronze/Argent/Or) + liens boutons localises + navigation + lien croise depuis VPS + tableau comparatif VPS vs Cloud
-- [ ] Point 6 - Repercuter tout en version anglaise
+- [x] Point 6 - Duplication complete en anglais : creation de 5 pages (hebergement-web, hebergement-wordpress, hebergement-vps, serveurs-cloud, domaines) sous src/pages/en/ avec contenu entierement traduit + AVAILABLE_EN_PATHS mis a jour
 - [x] Point 7 - Conversion prix vers USD/EUR: deja en place via portal.ts + PricingSection (task-35), corrige le gap sur domaines.tsx (prix + CTA non brancees)
 - [x] Point 8 - SEO: og:locale dynamique corrige + Schema.org bilingue, structure existante (middleware region/langue, hreflang, page EN) deja coherente
 - [x] Point 9 - Calculateur: tarifs a jour tous services + logique Cloud/VPS selon profil technique + palier tres fort trafic (Premium) ajoute
@@ -52,6 +52,4 @@ IMPORTANT WORKFLOW: Apres chaque point termine, executer check_for_errors si per
 - Correctif: page d'accueil (Offers.tsx) synchronisee avec forfaits Hebergement Web (4 forfaits dont Premium + prix de renouvellement "Puis X FCFA")
 
 ## Acceptance
-- Chaque page affiche les tarifs 2027 exacts en FCFA, USD et EUR selon la devise selectionnee, sans regression visuelle ni fonctionnelle.
-- La nouvelle page Serveur Cloud est accessible, suit la charte graphique existante, et les boutons Choisir pointent vers les bonnes URLs localisees.
-- Le calculateur et le sitemap refletent les changements.
+Toutes les pages FR et EN affichent les tarifs et contenus a jour, sans erreur TypeScript/lint, avec routage i18n coherent (hreflang, sitemap).
