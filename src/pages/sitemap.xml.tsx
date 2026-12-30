@@ -5,11 +5,14 @@ const BASE_URL = "https://spiderhoster.com";
 
 const staticPages = [
   { path: "", priority: "1.0", freq: "weekly" },
+  { path: "en", priority: "0.9", freq: "weekly" },
   { path: "hebergement-web", priority: "0.9", freq: "weekly" },
   { path: "hebergement-wordpress", priority: "0.9", freq: "weekly" },
   { path: "hebergement-vps", priority: "0.9", freq: "weekly" },
+  { path: "serveurs-cloud", priority: "0.9", freq: "weekly" },
   { path: "domaines", priority: "0.9", freq: "weekly" },
   { path: "emails-professionnels", priority: "0.7", freq: "weekly" },
+  { path: "calculateur", priority: "0.7", freq: "monthly" },
   { path: "a-propos", priority: "0.6", freq: "monthly" },
   { path: "blog", priority: "0.8", freq: "daily" },
   { path: "contact", priority: "0.6", freq: "monthly" },
