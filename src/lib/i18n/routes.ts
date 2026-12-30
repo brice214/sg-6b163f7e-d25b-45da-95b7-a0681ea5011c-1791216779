@@ -7,6 +7,8 @@ export const AVAILABLE_EN_PATHS: string[] = [
   "/hebergement-vps",
   "/serveurs-cloud",
   "/domaines",
+  "/a-propos",
+  "/contact",
 ];
 
 function normalize(path: string): string {
